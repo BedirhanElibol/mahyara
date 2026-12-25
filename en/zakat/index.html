@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zakat calculator: gold, cash, trade goods | Mahyara</title>
+<meta name="description" content="Calculate zakat on gold, silver, cash, money owed to you and trade goods. Nisab 80.18 grams of gold, rate one fortieth. Nothing you type leaves your browser.">
+<link rel="canonical" href="https://bedirhanelibol.github.io/mahyara/en/zakat/">
+<link rel="alternate" hreflang="tr" href="https://bedirhanelibol.github.io/mahyara/zekat/">
+<link rel="alternate" hreflang="en" href="https://bedirhanelibol.github.io/mahyara/en/zakat/">
+<link rel="alternate" hreflang="x-default" href="https://bedirhanelibol.github.io/mahyara/en/zakat/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mahyara">
+<meta property="og:title" content="Zakat calculator: gold, cash, trade goods | Mahyara">
+<meta property="og:description" content="Calculate zakat on gold, silver, cash, money owed to you and trade goods. Nisab 80.18 grams of gold, rate one fortieth. Nothing you type leaves your browser.">
+<meta property="og:url" content="https://bedirhanelibol.github.io/mahyara/en/zakat/">
+<meta property="og:image" content="https://bedirhanelibol.github.io/mahyara/gorsel/og-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E8ECE8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#13232B" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="../../gorsel/favicon.png">
+<link rel="preload" href="../../yazi/besley-800.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="../../css/site.css">
+</head>
+<body>
+<a class="atla" href="#icerik">Skip to content</a>
+<header class="ust"><a class="ad" href="../../en/">Mahyara</a><nav aria-label="Main menu"><a href="../../en/zakat/" aria-current="page">Zakat calculator</a><a href="../../en/#sorular">Questions</a><a href="../../zekat/" lang="tr" hreflang="tr">Türkçe</a></nav></header>
+<main class="metin zekat-ana" id="icerik">
+<h1>Zakat calculator</h1>
+<p>Enter today’s gold price per gram and what you own; the result appears at once. Use one currency throughout. Nothing you type leaves this page.</p>
+<form id="zekat">
+<fieldset><legend>Gold price</legend>
+<div class="alan"><label for="fiyat">Price of 24 carat gold per gram</label><input id="fiyat" name="fiyat" inputmode="decimal" autocomplete="off" aria-describedby="h-fiyat"><small id="h-fiyat" hidden>This number could not be read. Example: 1,250.50</small></div>
+</fieldset>
+<fieldset><legend>Your gold</legend>
+<div class="alan"><label for="a24">24 carat gold (grams)</label><input id="a24" name="a24" inputmode="decimal" autocomplete="off" aria-describedby="h-a24"><small id="h-a24" hidden>This number could not be read. Example: 1,250.50</small></div>
+<div class="alan"><label for="a22">22 carat gold (grams)</label><input id="a22" name="a22" inputmode="decimal" autocomplete="off" aria-describedby="h-a22"><small id="h-a22" hidden>This number could not be read. Example: 1,250.50</small></div>
+<div class="alan"><label for="a18">18 carat gold (grams)</label><input id="a18" name="a18" inputmode="decimal" autocomplete="off" aria-describedby="h-a18"><small id="h-a18" hidden>This number could not be read. Example: 1,250.50</small></div>
+<div class="alan"><label for="a14">14 carat gold (grams)</label><input id="a14" name="a14" inputmode="decimal" autocomplete="off" aria-describedby="h-a14"><small id="h-a14" hidden>This number could not be read. Example: 1,250.50</small></div>
+</fieldset>
+<fieldset><legend>Other assets</legend>
+<div class="alan"><label for="gumus">Value of silver</label><input id="gumus" name="gumus" inputmode="decimal" autocomplete="off" aria-describedby="h-gumus"><small id="h-gumus" hidden>This number could not be read. Example: 1,250.50</small></div>
+<div class="alan"><label for="nakit">Cash and bank</label><input id="nakit" name="nakit" inputmode="decimal" autocomplete="off" aria-describedby="h-nakit"><small id="h-nakit" hidden>This number could not be read. Example: 1,250.50</small></div>
+<div class="alan"><label for="alacak">Money owed to you</label><input id="alacak" name="alacak" inputmode="decimal" autocomplete="off" aria-describedby="h-alacak"><small id="h-alacak" hidden>This number could not be read. Example: 1,250.50</small></div>
+<div class="alan"><label for="ticaret">Trade goods</label><input id="ticaret" name="ticaret" inputmode="decimal" autocomplete="off" aria-describedby="h-ticaret"><small id="h-ticaret" hidden>This number could not be read. Example: 1,250.50</small></div>
+</fieldset>
+<fieldset><legend>Your debts</legend>
+<div class="alan"><label for="borc">Debts due within a year</label><input id="borc" name="borc" inputmode="decimal" autocomplete="off" aria-describedby="h-borc"><small id="h-borc" hidden>This number could not be read. Example: 1,250.50</small></div>
+</fieldset>
+<div class="sonuc"><output aria-live="polite"><span data-durum="fiyatYok">Enter today’s gold price per gram to calculate.</span><span data-durum="nisapAlti" hidden>Below the nisab. No zakat is due.</span><span data-durum="nisapUstu" hidden>Zakat due <strong id="tutar"></strong></span><span class="soluk" id="nisap" hidden>Nisab: 80.18 grams of gold = <span id="nisap-tutar"></span></span></output></div>
+</form>
+<p class="soluk">Wealth must stay at or above the nisab for one lunar year. Schools of law differ on jewellery and long-term debt; ask a scholar if unsure.</p>
+</main>
+<footer class="alt"><strong>Mahyara</strong><a href="../../en/privacy/">Privacy</a><a href="../../en/terms/">Terms of use</a><a href="../../en/support/">Support</a><a href="../../en/zakat/">Zakat calculator</a></footer>
+<script type="module" src="../../js/zekat.js"></script>
+</body>
+</html>

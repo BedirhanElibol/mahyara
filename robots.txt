@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bedirhanelibol.github.io/mahyara/sitemap.xml
