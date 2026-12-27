@@ -1,0 +1,27 @@
+name: yoklama
+# Ortak hatim sunucusunu ayakta tutar: ücretsiz plan, bir hafta az sorgu gören veritabanını durdurur.
+# Yanıt gelmezse çalışma başarısız olur ve GitHub depo sahibine e-posta atar.
+on:
+  schedule:
+    - cron: '17 1,7,13,19 * * *'
+  workflow_dispatch:
+permissions:
+  actions: write
+jobs:
+  yokla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Sorgu
+        env:
+          ADRES: ${{ secrets.SUNUCU_ADRES }}
+          ANAHTAR: ${{ secrets.SUNUCU_ANAHTAR }}
+        run: |
+          for i in 1 2 3; do
+            curl -sSf --retry 4 --retry-all-errors --max-time 20 -o /dev/null "$ADRES/rest/v1/hatim?select=id&limit=1" -H "apikey: $ANAHTAR"
+            sleep 5
+          done
+      - name: Zamanlama 60 gün sonra kapanmasın
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/yoklama.yml/enable"
