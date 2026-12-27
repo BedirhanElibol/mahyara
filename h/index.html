@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shared khatm invitation | Mahyara</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Take a juz and light its lamp.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mahyara">
+<meta property="og:title" content="Ortak hatim · Shared khatm">
+<meta property="og:description" content="Bir cüz al. Take a juz.">
+<meta property="og:url" content="https://bedirhanelibol.github.io/mahyara/h/">
+<meta property="og:image" content="https://bedirhanelibol.github.io/mahyara/gorsel/og-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E8ECE8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#13232B" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="../gorsel/favicon.png">
+<link rel="stylesheet" href="../css/site.css">
+<style>
+.davet { min-height: calc(100svh - 10rem); }
+.davet h1 { margin-bottom: 1rem; }
+.davet .ac { display: inline-block; margin: 1.75rem 0; padding: .95rem 1.75rem; border-radius: 10px; background: var(--eylem); color: var(--zemin); font-weight: 700; text-decoration: none; }
+.davet .kod { display: block; font: 800 1.9rem/1.2 Besley, Georgia, serif; letter-spacing: .08em; direction: ltr; unicode-bidi: isolate; user-select: all; }
+.davet button { margin: .25rem 0 1.5rem; padding: .6rem 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; text-underline-offset: .2em; cursor: pointer; }
+.davet .magaza { display: flex; flex-wrap: wrap; gap: 1.25rem; margin-top: 1rem; }
+</style>
+</head>
+<body>
+<header class="ust"><a class="ad" href="../en/">Mahyara</a></header>
+<main class="metin davet" id="icerik">
+<div id="var">
+<h1 data-m="baslik">You are invited to a shared khatm</h1>
+<p data-m="acik">Open it in Mahyara, pick a free juz and light its lamp when you finish reading. No account needed.</p>
+<a class="ac" id="ac" href="../en/" data-m="ac">Open in Mahyara</a>
+<p data-m="kod">Invitation code</p>
+<strong class="kod" id="kod"></strong>
+<button type="button" id="kopya" data-m="kopya" aria-live="polite">Copy code</button>
+<p data-m="yok">If the app did not open, install it first, then tap this link again or enter the code in the Khatm tab.</p>
+</div>
+<p id="bozuk" data-m="bozuk" hidden>This link has no invitation code. Ask the person who invited you to send it again.</p>
+<p class="magaza"><a data-magaza="ios" hidden>App Store</a><a data-magaza="android" hidden>Google Play</a></p>
+<p id="yakinda" data-m="yakinda">Mahyara is coming soon to the App Store and Google Play.</p>
+</main>
+<script type="module" src="../js/davet.js"></script>
+</body>
+</html>
